@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "oS4tz+1aAPo=",
+  "dgSpecHash": "y2iYvQjxRiw=",
   "success": true,
-  "projectFilePath": "C:\\Users\\HP\\Documents\\5BHITS\\SWE\\Socketserver\\Server.cs\\Server.cs.csproj",
+  "projectFilePath": "C:\\Users\\HP\\Documents\\5BHITS\\SWE\\04-ChatClient-ChatServer-mdinc\\Socketserver\\Server.cs\\Server.cs.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\HP\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.34\\microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
     "C:\\Users\\HP\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.34\\microsoft.windowsdesktop.app.ref.8.0.34.nupkg.sha512",

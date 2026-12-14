@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\HP\\Documents\\5BHITS\\SWE\\Socketserver\\Server.cs\\Server.cs.csproj",
+      "projectUniqueName": "C:\\Users\\HP\\Documents\\5BHITS\\SWE\\04-ChatClient-ChatServer-mdinc\\Socketserver\\Server.cs\\Server.cs.csproj",
       "projectName": "Server.cs",
-      "projectPath": "C:\\Users\\HP\\Documents\\5BHITS\\SWE\\Socketserver\\Server.cs\\Server.cs.csproj",
+      "projectPath": "C:\\Users\\HP\\Documents\\5BHITS\\SWE\\04-ChatClient-ChatServer-mdinc\\Socketserver\\Server.cs\\Server.cs.csproj",
       "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\HP\\Documents\\5BHITS\\SWE\\Socketserver\\Server.cs\\obj\\",
+      "outputPath": "C:\\Users\\HP\\Documents\\5BHITS\\SWE\\04-ChatClient-ChatServer-mdinc\\Socketserver\\Server.cs\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\HP\\AppData\\Roaming\\NuGet\\NuGet.Config"
