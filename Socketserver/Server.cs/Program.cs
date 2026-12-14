@@ -247,28 +247,24 @@ class Program
     // Läuft in eigenem Thread: Der Server kann selbst Nachrichten
     // in die Konsole tippen, die an alle Clients gehen.
     // ------------------------------------------------------------------------
-    static void ServerSendMessages()
+   
+static void ServerSendMessages()
+{
+    while (true)
     {
-        while (true)
+        Console.Write($"[{serverUsername}]: ");
+
+        string message = Console.ReadLine();
+
+        if (!string.IsNullOrEmpty(message))
         {
-            // Eingabeaufforderung mit dem Servernamen
-            Console.Write($"[{serverUsername}]: ");
+            string fullMessage = ChatMessageFormatter.Format(serverUsername, message);
 
-            // Wartet, bis der Benutzer eine Zeile eingibt und Enter drückt
-            string message = Console.ReadLine();
-
-            // Leere Eingaben ignorieren
-            if (!string.IsNullOrEmpty(message))
-            {
-                // Name vor die Nachricht setzen, z.B. "[Server]: Hallo"
-                string fullMessage = $"[{serverUsername}]: {message}";
-
-                // sender = null: Es gibt keinen Absender-Client, also
-                // bekommen ALLE Clients die Nachricht.
-                BroadcastMessage(fullMessage, null);
-            }
+            BroadcastMessage(fullMessage, null);
         }
     }
+}
+
 
     // ------------------------------------------------------------------------
     // Schickt eine Nachricht an alle Clients außer dem Absender.
@@ -420,7 +416,7 @@ class Program
                             continue;
 
                         // Benutzername davorsetzen, z.B. "[Max]: Hallo"
-                        string fullMessage = $"[{username}]: {message}";
+                        string fullMessage = ChatMessageFormatter.Format(username, message);
 
                         // Text -> Bytes
                         byte[] data = Encoding.UTF8.GetBytes(fullMessage);
