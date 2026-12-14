@@ -1,15 +1,19 @@
-﻿namespace Chat.Tests;
+﻿
+using NUnit.Framework;
 
-public class Tests
+public class ChatMessageFormatterTests
 {
-    [SetUp]
-    public void Setup()
-    {
-    }
-
     [Test]
-    public void Test1()
+    public void Format_IncludesUsernameAndMessage()
     {
-        Assert.Pass();
+        // Arrange
+        string username = "Anna";
+        string message = "Hallo";
+
+        // Act
+        string result = ChatMessageFormatter.Format(username, message);
+
+        // Assert
+        Assert.That(result, Is.EqualTo("[Anna]: Hallo"));
     }
 }
